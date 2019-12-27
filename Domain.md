@@ -11,7 +11,7 @@ The standard 52-card deck of French playing cards is the most common deck of pla
 ### Hand Ranking
 1. Royal flush: A, K, Q, J, 10, all the same suit. (A K Q J T)
 2. Straight flush: Five cards in a sequence, all in the same suit. (8 7 6 5 4)
-3. Four of a kind: All four cards of the same rank. (J J J J 7)
+3. Poker: All four cards of the same rank. (J J J J 7)
 4. Full house: Three of a kind with a pair. (T T T 9 9)
 5. Flush: Any five cards of the same suit, but not in a sequence. (4 J 8 2 9)
 6. Straight: Five cards in a sequence, but not of the same suit. (9 8 7 6 5)
