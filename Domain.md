@@ -52,7 +52,7 @@ Generally, the "big blind" is equal to the minimum bet. The "small blind" is nor
 ## Glossar
 
 Card
-: A double-side-printed piece of paper with an undistinguishable back-side and an individual front-side consists of a suit and a rank
+: A double-side-printed piece of paper with an undistinguishable back-side (back) and an individual front-side (face) consists of a suit and a rank
 
 Suit
 : One of 4 different kinds: clubs (♣), diamonds (♦), hearts (♥) and spades (♠)
@@ -85,7 +85,10 @@ Big Blind
 : The player next to Small Blind (clock-wise). Has to pay the Big Blind Bid
 
 Bidding Round
-: All non-faulted players take one of 3 decisions one after the other in a clock-wise order: Call, Raise or Fault.
+: All non-faulted players take one of 4 decisions one after the other in a clock-wise order: Check, Call, Raise or Fault.
+
+Check
+: A Player does not place a new bid, basically passing. This is only possible if the current player's bid is equal to the highest bid in the ongoing bidding round. 
 
 Call
 : A Player places a Bid where the amount is the current highest bid of the round
