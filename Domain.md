@@ -6,7 +6,7 @@
 A **card game**(Entity) is played with a **deck**(Composition of Cards) or pack of playing **cards**(Entity) which are identical in size and shape. Each card has two sides, the **face**(Attribute of Card) and the back. Normally the backs of the cards are indistinguishable. The faces of the cards may all be unique, or there can be duplicates. **The composition of a deck is known to each player**(Rule). In some cases several decks are **shuffled**(Action on Deck) together to form a single pack or shoe.
 
 ### Deck
-The standard 52-card deck of French playing cards is the most common deck of playing cards used today. It includes thirteen ranks in each of the four French suits: **clubs** (♣), **diamonds** (♦), **hearts** (♥) and **spades** (♠), with reversible "court" or face cards. Each suit includes an **ace**, a **king**, **queen** and **jack**, each depicted with a symbol of its suit; and **ranks two through ten**, with each card depicting that many symbols (pips) of its suit.
+The standard 52-card deck of French playing cards is the most common deck of playing cards used today. It includes thirteen ranks in each of the four French suits: **clubs** (♣), **diamonds** (♦), **hearts** (♥) and **spades** (♠), with reversible "court" or face cards. Each suite includes an **ace**, a **king**, **queen** and **jack**, each depicted with a symbol of its suit; and **ranks two through ten**, with each card depicting that many symbols (pips) of its suit.
 
 ### Hand Ranking
 1. Royal flush: A, K, Q, J, 10, all the same suit. (A K Q J T)
@@ -19,6 +19,9 @@ The standard 52-card deck of French playing cards is the most common deck of pla
 8. Two pair: Two different pairs. (4 4 3 3 Q)
 9. Pair: Two cards of the same rank. (A A 8 4 7)
 10. High Card: When you haven't made any of the hands above, the highest card plays. In the example, the jack plays as the highest card. (3 J 8 4 2)
+
+#### Kicker
+A kicker, also called a side card, is a card in a poker hand that does not itself take part in determining the rank of the hand, but that may be used to break ties between hands of the same rank.
 
 ## Description
 
@@ -108,3 +111,5 @@ Pod
 Hand
 : Hole Cards combined with Community Cards form each player's hand. The player with the strongest hand wins the Pod
 
+Kicker
+: Highest Card that is not part of the highest formation.
