@@ -2,7 +2,7 @@
 
 ## Overall Commitments
 
-* We write down every architectural decisions (decisions.md)
+* We write down every architectural [decisions](../Decisions)
 
 ## Overall Process
 
@@ -14,6 +14,6 @@
 
 ## RE
 
-1. Gather full-text infomation
+1. Gather full-text information
 2. tokenize and clean-up information
 3. draw class diagram
