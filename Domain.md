@@ -51,6 +51,18 @@ Generally, the "big blind" is equal to the minimum bet. The "small blind" is nor
 
 ## Glossar
 
+Card
+: A double-side-printed piece of paper with an undistinguishable back-side and an individual front-side consists of a suit and a rank
+
+Suit
+: One of 4 different kinds: clubs (♣), diamonds (♦), hearts (♥) and spades (♠)
+
+Rank
+: There are 13 different ranks (4 courts and 9 numbers): A K Q J T 9 8 7 6 5 4 3 2
+
+Deck
+: A set of 52 Cards
+
 Game
 : One round of Texas Holdem Poker
 
